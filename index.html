@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Космічне слайд-шоу — Фотоархів Аполлона</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header><b>Фотоархів Аполлона</b><span>Лабораторна №3 · Варіант 3</span></header>
+  <main>
+    <h1>Космічне слайд-шоу</h1>
+    <div class="workspace">
+      <figure class="slide">
+        <img id="slide" src="images/earthrise.jpg" alt="Земля над місячним горизонтом">
+        <figcaption id="caption">Схід Землі · Аполлон-8</figcaption>
+      </figure>
+      <section class="panel">
+        <h2>Показ знімків</h2>
+        <p id="period"></p><p id="timing" aria-live="polite"></p>
+        <button id="configure">Змінити інтервал</button>
+      </section>
+    </div>
+    <section class="numbers">
+      <h2>Шахова таблиця</h2>
+      <form id="range">
+        <label>Мінімум<input type="number" id="low" value="-10" step="1" required></label>
+        <label>Максимум<input type="number" id="high" value="30" step="1" required></label>
+        <button class="primary">Згенерувати</button>
+      </form>
+      <div class="scroll"><table aria-label="Випадкові цілі числа"><tbody id="cells"></tbody></table></div>
+    </section>
+    <dialog id="dialog" aria-labelledby="dtitle">
+      <form id="interval">
+        <h2 id="dtitle">Інтервал показу</h2>
+        <label>Час між знімками, с<input id="seconds" type="number" value="3" min="0.1" max="86400" step="0.1" required autofocus></label>
+        <button class="primary">Почати показ</button>
+      </form>
+    </dialog>
+  </main>
+  <footer>Фотографії NASA · Місії «Аполлон»</footer>
+</body>
+</html>
